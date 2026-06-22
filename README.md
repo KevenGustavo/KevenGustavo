@@ -1,48 +1,61 @@
-# **Olá, eu sou Keven Gomes!**
+<div align="center">
+  <h1>Hi, I'm Keven Gomes 👋</h1>
+  <h3>Data Engineer | Building Scalable Pipelines & Cloud Data Platforms</h3>
+</div>
 
-<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&pause=1000&color=2496ED&width=435&lines=Computer+Engineer;Data+Engineer;Full-Stack+Developer;Data+Analyst" alt="Typing SVG" /></a>
+<br/>
 
-## **Sobre mim**
+I specialize in architecting highly available data infrastructure and automated ETL/ELT pipelines. With a strong foundation in Computer Engineering and high-volume transactional ecosystems, I bridge the gap between robust data architecture and scalable software development. 
 
-Sou um desenvolvedor focado em **eficiência**. Minha missão é eliminar trabalhos manuais repetitivos através de código limpo e arquitetura de dados robusta.
+I transform manual, error-prone bottlenecks into reliable data systems, reducing operational processing times and delivering actionable, real-time analytics for business leadership.
 
-* **Atualmente:** Crio automações de ETL e ferramentas de observabilidade/analise de controle logístico na **Ambev**.
-* **Freelance:** Desenvolvo APIs REST e sistemas web completos (Laravel/Docker) para clientes reais.
-* **Formação:** Bacharel em Ciência e Tecnologia (Concluído) & Engenharia da Computação (Em andamento) pela UFMA.
+### 🛠️ Core Tech Stack
 
-## **Arsenal Técnico**
+<div align="center">
+  <img src="https://img.shields.io/badge/Python-14354C?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
+  <img src="https://img.shields.io/badge/Apache_Spark-E25A1C?style=for-the-badge&logo=apachespark&logoColor=white" alt="Apache Spark" />
+  <img src="https://img.shields.io/badge/Databricks-FF3621?style=for-the-badge&logo=databricks&logoColor=white" alt="Databricks" />
+  <img src="https://img.shields.io/badge/Apache_Airflow-017CEE?style=for-the-badge&logo=apacheairflow&logoColor=white" alt="Apache Airflow" />
+  
+  <br/>
+  
+  <img src="https://img.shields.io/badge/Microsoft_Azure-0089D6?style=for-the-badge&logo=microsoftazure&logoColor=white" alt="Microsoft Azure" />
+  <img src="https://img.shields.io/badge/Google_Cloud-4285F4?style=for-the-badge&logo=googlecloud&logoColor=white" alt="Google Cloud" />
+  <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker" />
+  
+  <br/>
 
-**Backend & Engenharia de Dados:**
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)
-![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=for-the-badge&logo=laravel&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-003B57?style=for-the-badge&logo=postgresql&logoColor=white)
+  <img src="https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL" />
+  <img src="https://img.shields.io/badge/Microsoft_SQL_Server-CC2927?style=for-the-badge&logo=microsoftsqlserver&logoColor=white" alt="SQL Server" />
+</div>
 
-**Infraestrutura & Ferramentas:**
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
-![Git](https://img.shields.io/badge/GIT-E44C30?style=for-the-badge&logo=git&logoColor=white)
+<br/>
 
-**Business Intelligence:**
-![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
-![Excel](https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoft-excel&logoColor=white)
+### 🚀 Featured Architecture & Pipelines
 
-## **Projetos Destaque**
+* **[PostgreSQL High-Availability & Chaos Engineering](https://github.com/KevenGustavo/postgres-ha-auto-failover-lab)**
+  * **Stack:** PostgreSQL 16, Patroni, etcd, HAProxy, Docker Compose, Python
+  * **Architecture:** Engineered a strict CP-Distributed Consensus cluster (Raft) guaranteeing Zero Data Loss (RPO=0) and automated sub-30s failover (RTO). Includes a custom SRE Chaos suite to physically audit network partitions and orchestrate self-healing without Split-Brain.
 
-#### [Sistema de Gestão de Bens Patrimoniais(SGBP)](https://github.com/KevenGustavo/SGBP)
-*Líder Técnico & Desenvolvedor Full-Stack*
+* **[Modern Data Stack: MovieLens Cloud Analytics](https://github.com/KevenGustavo/movie-analytics-pipeline)**
+  * **Stack:** Apache Airflow, Google Cloud (GCS & BigQuery), SQL, Metabase, Python
+  * **Architecture:** Cloud-native ELT pipeline automating data ingestion from raw files to a dimensional data warehouse (Star Schema). Implemented FinOps practices for idempotent uploads and pre-load data quality masking for optimized BigQuery computing.
 
-Um ERP completo para controle de inventário.
-- **Tech:** PHP, Laravel, PostgreSQL, Javascript, TailwindCSS .
-- **Destaque:** Geração de relatórios PDF dinâmicos e rastreabilidade total de movimentações dos bens.
+* **[OpenWeather Orchestrated ETL Pipeline](https://github.com/KevenGustavo/open-weather-etl-pipeline.git)**
+  * **Stack:** Apache Airflow, Python (Pandas/Parquet), PostgreSQL, Docker
+  * **Architecture:** Fully containerized DAG pipeline extracting real-time REST API data, handling complex JSON flattening and timezone normalization, and injecting sanitized records into a relational database.
 
-#### [Weather API Pipeline ETL com Docker](https://github.com/KevenGustavo/weather-etl-pipeline)
-*Engenharia de Dados*
+<br/>
 
-Pipeline de extração e carga de dados containerizado.
-- **Tech:** Python, Pandas, PostgreSQL, Docker.
-- **Destaque:** Orquestração de ambiente isolado para manipulação de dados.
+### 🌱 Currently Expanding My Stack
+* Deepening knowledge in distributed data processing with **Apache Spark**.
+* Exploring modern Lakehouse architectures on **Azure Databricks**.
 
-## Contato
-- **LinkedIn:** [linkedin.com/keven-gomes](https://www.linkedin.com/in/keven-gomes)
-- **Email:** kevengustavo2012@gmail.com
+<br/>
+
+### 🤝 Let's Connect
+
+<div align="center">
+  <a href="https://www.linkedin.com/in/keven-gomes"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="mailto:kevengustavo2012@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+</div>
