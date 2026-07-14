@@ -40,7 +40,7 @@ Beyond cloud infrastructure, I have a strong track record of transforming manual
 
 ### 🚀 Featured Architecture & Pipelines
 
-* **[E-Commerce Modern Data Stack: End-to-End Analytics](https://github.com/KevenGustavo/dbt-airflow-mds)**
+* **[E-Commerce Modern Data Stack: End-to-End Analytics](https://github.com/KevenGustavo/mds-mongodb-dbt-project.git)**
   * **Stack:** Apache Airflow, dbt Core, PostgreSQL, MongoDB, Metabase, Docker & Astro CLI
   * **Architecture:** Engineered a robust ELT pipeline extracting nested JSON documents from a transactional NoSQL database into a structured Data Warehouse. The pipeline follows the Medallion Architecture and utilizes Astronomer Cosmos to translate dbt models into visual Airflow TaskGroups, actively solving engineering bottlenecks like XCom Bloat and grain changes.
 
