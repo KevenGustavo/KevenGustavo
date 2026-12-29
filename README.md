@@ -74,9 +74,9 @@ flowchart LR
 | [`data-warehouse-project`](https://github.com/KevenGustavo/data-warehouse-project) | TSQL | 2026-07-05 | [Architecture Case](https://kevengustavo.github.io/#cases) |
 | [`vigitel-dashboard`](https://github.com/KevenGustavo/vigitel-dashboard) | Vue | 2026-09-29 | [Live Demo](https://vigitel-dashboard.vercel.app) |
 | [`movie-analytics-pipeline`](https://github.com/KevenGustavo/movie-analytics-pipeline) | Python | 2026-04-15 | [Architecture Case](https://kevengustavo.github.io/#cases) |
-| [`oceanix-data-plataform`](https://github.com/KevenGustavo/oceanix-data-plataform) | Python | 2026-07-17 | [Architecture Case](https://kevengustavo.github.io/#cases) |
+| [`oceanix-data-plataform`](https://github.com/KevenGustavo/oceanix-data-plataform) | Python | 2026-12-29 | [Architecture Case](https://kevengustavo.github.io/#cases) |
 
-<sub>Automatically refreshed via GitHub Actions from public repositories only · 24 public repositories · Last sync: 2026-12-29</sub>
+<sub>Automatically refreshed via GitHub Actions from public repositories only · 25 public repositories · Last sync: 2026-12-29</sub>
 <!-- GITHUB-METRICS:END -->
 
 ---
